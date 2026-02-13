@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Batoot ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts"></div>
+<audio id="heartbeat" src="heartbeat.mp3" loop></audio>
+
+<!-- الصفحة الأولى -->
+<div class="screen" id="login">
+  <div class="heart-card">
+    <h1>❤️ Happy Valentine ❤️</h1>
+    <input type="password" id="password" placeholder="password">
+    <button id="enterBtn" onclick="unlock()">Enter ❤️</button>
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- الصفحة الثانية -->
+<div class="screen hidden" id="messagePage">
+  <div class="card">
+    <p id="text"></p>
+    <button id="startBtn" class="hidden" onclick="goToVideo()">Start ❤️</button>
+  </div>
+</div>
+
+<!-- الصفحة الثالثة -->
+<div class="screen hidden" id="videoPage">
+  <div class="card">
+    <video id="vid" controls>
+      <source src="IMG_7496.mp4" type="video/mp4">
+    </video>
+
+    <div class="slider">
+      <button onclick="prev()">⬅</button>
+      <img id="sliderImg" src="IMG_7486.jpg">
+      <button onclick="next()">➡</button>
+    </div>
+<!-- تحت العداد -->
+<div class="counter" id="timeTogether"></div>
+<div class="specialDate">
+  <span>16/9/2025</span> - <span>forever ❤️</span>
+</div>
+
+    <div class="counter" id="timeTogether"></div>
+
+    <h2 class="loveText">❤️ بحببببك يابطوط ❤️</h2>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
